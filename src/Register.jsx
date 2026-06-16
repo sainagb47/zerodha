@@ -37,7 +37,7 @@ function Register() {
         }
 
         try {
-            let response = await fetch('http://localhost:3000/register', {
+            let response = await fetch('https://ecommerce-yewh.onrender.com/register', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'

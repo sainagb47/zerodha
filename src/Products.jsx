@@ -10,7 +10,7 @@ function Products() {
 
   useEffect(() => {
     // Fetching data from your backend link
-    fetch('http://localhost:3000/products')
+    fetch('https://ecommerce-yewh.onrender.com/products')
       .then(response => response.json())
       .then(data => setproducts(data))
       .catch(error => console.error("Error fetching data from backend: ", error));
